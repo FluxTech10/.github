@@ -62,11 +62,11 @@ FluxTech is an engineering studio for teams that want software to feel thoughtfu
 <table>
   <tr>
     <td width="50%">
-      <a href="https://fluxtech.in/work/workflow">
-        <img src="https://fluxtech.in/images/projects/workflow.webp" alt="Workflow OS" width="100%" />
+      <a href="https://fluxtech.in/work/home-helper">
+        <img src="https://fluxtech.in/images/projects/home-helper.webp" alt="Home Helper home-service marketplace" width="100%" />
       </a>
-      <h3>Workflow OS</h3>
-      <p>A focused operations platform for turning scattered work into visible, repeatable workflows.</p>
+      <h3>Home Helper</h3>
+      <p>A home-services marketplace connecting customers with nearby professionals across 200+ services.</p>
     </td>
     <td width="50%">
       <a href="https://fluxtech.in/work/multi-model">
@@ -96,31 +96,76 @@ FluxTech is an engineering studio for teams that want software to feel thoughtfu
 
 <p align="center"><a href="https://fluxtech.in/work"><strong>See the full project directory →</strong></a></p>
 
-## ⚡ Our technology language
+## Our technology language
 
-<p>
-  <img src="https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Vite-0F172A?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
-  <img src="https://img.shields.io/badge/GSAP-0F172A?style=for-the-badge&logo=greensock&logoColor=88CE02" alt="GSAP" />
-  <img src="https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Cloudflare-0F172A?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
-</p>
+Tools we know, chosen for what you need.
 
-We care about the details that make products last: accessible interactions, responsive layouts, meaningful motion, clean architecture, strong performance and reduced-motion support.
+<table>
+  <tr>
+    <td align="center" width="20%"><img src="https://fluxtech.in/images/technologies/typescript.svg" alt="" width="32" height="32" /><br />TypeScript</td>
+    <td align="center" width="20%"><img src="https://fluxtech.in/images/technologies/react.svg" alt="" width="32" height="32" /><br />React</td>
+    <td align="center" width="20%"><img src="https://fluxtech.in/images/technologies/vite.svg" alt="" width="32" height="32" /><br />Vite</td>
+    <td align="center" width="20%"><img src="https://fluxtech.in/images/technologies/flutter.svg" alt="" width="32" height="32" /><br />Flutter</td>
+    <td align="center" width="20%"><img src="https://fluxtech.in/images/technologies/langgraph.svg" alt="" width="32" height="32" /><br />LangGraph</td>
+  </tr>
+  <tr>
+    <td align="center" width="20%"><img src="https://fluxtech.in/images/technologies/n8n.svg" alt="" width="32" height="32" /><br />n8n</td>
+    <td align="center" width="20%"><img src="https://fluxtech.in/images/technologies/python.svg" alt="" width="32" height="32" /><br />Python</td>
+    <td align="center" width="20%"><img src="https://fluxtech.in/images/technologies/pgvector.svg" alt="" width="32" height="32" /><br />pgvector</td>
+    <td align="center" width="20%"><img src="https://fluxtech.in/images/technologies/postgresql.svg" alt="" width="32" height="32" /><br />PostgreSQL</td>
+    <td align="center" width="20%"><img src="https://fluxtech.in/images/technologies/pandas.svg" alt="" width="32" height="32" /><br />pandas</td>
+  </tr>
+  <tr>
+    <td align="center" width="20%"><img src="https://fluxtech.in/images/technologies/aws.svg" alt="" width="32" height="32" /><br />Amazon Web Services</td>
+    <td align="center" width="20%"><img src="https://fluxtech.in/images/technologies/azure.svg" alt="" width="32" height="32" /><br />Microsoft Azure</td>
+    <td align="center" width="20%"><img src="https://fluxtech.in/images/technologies/gcp.svg" alt="" width="32" height="32" /><br />Google Cloud</td>
+    <td align="center" width="20%"><img src="https://fluxtech.in/images/technologies/docker.svg" alt="" width="32" height="32" /><br />Docker</td>
+    <td align="center" width="20%"><img src="https://fluxtech.in/images/technologies/github-actions.svg" alt="" width="32" height="32" /><br />GitHub Actions</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://fluxtech.in/images/technologies/nextjs.svg" alt="" width="32" height="32" /><br />Next.js</td>
+    <td align="center"><img src="https://fluxtech.in/images/technologies/fastapi.svg" alt="" width="32" height="32" /><br />FastAPI</td>
+    <td align="center"><img src="https://fluxtech.in/images/technologies/django.svg" alt="" width="32" height="32" /><br />Django</td>
+    <td align="center"><img src="https://fluxtech.in/images/technologies/supabase.svg" alt="" width="32" height="32" /><br />Supabase</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://fluxtech.in/images/technologies/langchain.svg" alt="" width="32" height="32" /><br />LangChain</td>
+    <td align="center"><img src="https://fluxtech.in/images/technologies/llamaindex.svg" alt="" width="32" height="32" /><br />LlamaIndex</td>
+    <td align="center"><img src="https://fluxtech.in/images/technologies/langsmith.svg" alt="" width="32" height="32" /><br />LangSmith</td>
+    <td align="center"><img src="https://fluxtech.in/images/technologies/langfuse.svg" alt="" width="32" height="32" /><br />Langfuse</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://fluxtech.in/images/technologies/openai-api.svg" alt="" width="32" height="32" /><br />OpenAI API</td>
+    <td align="center"><img src="https://fluxtech.in/images/technologies/gemini-api.svg" alt="" width="32" height="32" /><br />Gemini API</td>
+    <td align="center"><img src="https://fluxtech.in/images/technologies/pinecone.svg" alt="" width="32" height="32" /><br />Pinecone</td>
+    <td></td>
+  </tr>
+</table>
 
-## ◌ How we work
+## How we work
 
-```text
-  Understand  →  Shape  →  Build  →  Refine  →  Launch
-     context      system      product     details      momentum
-```
+Clear conversations and visible progress: we share the thinking, work in milestones and make room for your feedback.
 
-1. **Understand** — clarify the opportunity, users and constraints.
-2. **Shape** — turn the direction into a useful product and technical plan.
-3. **Build** — ship the core experience with a maintainable foundation.
-4. **Refine** — test, tune, animate and polish the moments that matter.
-5. **Launch** — make the next iteration easier with clear documentation and ownership.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>01 &nbsp; Listen &amp; understand</h3>
+      <p>Start with your users, your goals and the problem worth solving.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>02 &nbsp; Design &amp; connect</h3>
+      <p>Shape a clear experience and the architecture that supports it.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>03 &nbsp; Build &amp; evolve</h3>
+      <p>Review real progress, launch thoughtfully and keep improving.</p>
+    </td>
+  </tr>
+</table>
+
+[Explore our process](https://fluxtech.in/company#process)
 
 ## ✦ Let’s make something useful
 
